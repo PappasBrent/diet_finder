@@ -2,6 +2,9 @@
 
 Finds diets that satisfy all one's daily nutrition requirements.
 
+For information on the algorithm behind this code, see this [blog
+post](blog/2026/03/17/optimizing-my-diet-with-code.html).
+
 ## Dependencies
 
 - `python3`: `sudo apt install python3`
