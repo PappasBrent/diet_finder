@@ -29,6 +29,10 @@ def is_solved(diet: list[int]) -> bool:
     return all([nutrient_value >= 100 for nutrient_value in nutrition])
 
 
+# TODO(Brent): Refactor this function to use a BFS approach instead. That
+# should return more varied diets. Will want to use a dictionary to cache
+# previous results instead of @cache. Can also experiment with heuristics for
+# finding diets faster.
 @functools.cache
 def solve(diet: tuple[int], n: int) -> set[tuple[int]]:
     if get_diet_calories(diet) > max_calories:
